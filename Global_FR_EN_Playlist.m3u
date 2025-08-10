@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 group-title="FR_Europa",FR Channels
+https://iptv-org.github.io/iptv/countries/fr.m3u
+#EXTINF:-1 group-title="FR_Europa",CH Channels
+https://iptv-org.github.io/iptv/countries/ch.m3u
+#EXTINF:-1 group-title="FR_Europa",LU Channels
+https://iptv-org.github.io/iptv/countries/lu.m3u
+#EXTINF:-1 group-title="FR_Europa",BE Channels
+https://iptv-org.github.io/iptv/countries/be.m3u
+#EXTINF:-1 group-title="FR_Americas",CA Channels
+https://iptv-org.github.io/iptv/countries/ca.m3u
+#EXTINF:-1 group-title="FR_Africa",BF Channels
+https://iptv-org.github.io/iptv/countries/bf.m3u
+#EXTINF:-1 group-title="FR_Africa",CD Channels
+https://iptv-org.github.io/iptv/countries/cd.m3u
+#EXTINF:-1 group-title="FR_Africa",CG Channels
+https://iptv-org.github.io/iptv/countries/cg.m3u
+#EXTINF:-1 group-title="FR_Africa",CI Channels
+https://iptv-org.github.io/iptv/countries/ci.m3u
+#EXTINF:-1 group-title="FR_Africa",BJ Channels
+https://iptv-org.github.io/iptv/countries/bj.m3u
+#EXTINF:-1 group-title="FR_Africa",TG Channels
+https://iptv-org.github.io/iptv/countries/tg.m3u
+#EXTINF:-1 group-title="EN_Global",GB Channels
+https://iptv-org.github.io/iptv/countries/gb.m3u
+#EXTINF:-1 group-title="EN_Global",HK Channels
+https://iptv-org.github.io/iptv/countries/hk.m3u
+#EXTINF:-1 group-title="EN_Global",SG Channels
+https://iptv-org.github.io/iptv/countries/sg.m3u
+#EXTINF:-1 group-title="EN_Global",MY Channels
+https://iptv-org.github.io/iptv/countries/my.m3u
+#EXTINF:-1 group-title="EN_Global",PH Channels
+https://iptv-org.github.io/iptv/countries/ph.m3u
